@@ -50,4 +50,26 @@ a,b=12,-5
 c=a//b
 print(c)
 
-#8 - remainder is negatve when 
+#8 - remainder is negatve when denominator is negative
+
+
+'''+/+ = +ve
+-/- = -ve 
++/- = -ve
+-/+ = +ve '''
+
+a,b=12,3
+c=a/b
+print(c)
+
+a,b=-12,-3
+c=a/b
+print(c)
+
+a,b=12,-3
+c=a/b
+print(c)
+
+a,b=-12,3
+c=a/b
+print(c)

@@ -25,8 +25,8 @@ Operator	Meaning	                Example 	Result
 !=      	Not equal to	        a != b	    True
 >	        Greater than	        a > b	    True
 <       	Less than	            a < b	    False
->=	        Greater than or equal	a >= b	    True
-<=	        Less than or equal  	a <= b	    False
+>=	      Greater than or equal	a >= b	    True
+<=	      Less than or equal  	a <= b	    False
 
 Remember:
 - = assigns a value.
@@ -36,15 +36,15 @@ Remember:
 3. Assignment operators
 Used to assign or update variable values.
 x = 10
-Operator	Example	        Equivalent operation	New value
-=	        x = 10	        Assign 10	            10
+Operator  	Example	        Equivalent operation	New value
+=	          x = 10	        Assign 10	            10
 +=	        x += 5	        x = x + 5	            15
--=	        x -= 3	        x = x - 3	             7
-*=	        x *= 2      	x = x * 2	            20
+-=	        x -= 3	        x = x - 3	            7
+*=	        x *= 2        	x = x * 2	            20
 /=	        x /= 2	        x = x / 2	            5.0
-//=	        x //= 3     	x = x // 3	            3
+//=	        x //= 3       	x = x // 3	          3
 %=	        x %= 3	        x = x % 3	            1
-**=	        x **= 2	        x = x ** 2	            100
+**=	        x **= 2	        x = x ** 2	          100
 
 Each example starts with x = 10 independently.
 

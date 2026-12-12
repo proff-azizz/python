@@ -1,0 +1,160 @@
+1. Arithmetic operators
+a=10
+b=3
+Operator	          Meaning	    Example	    Result
++	                 Addition	        a + b 	  13
+-	                Subtraction  	    a - b 	  7
+*	                Multiplication   	a * b  	  30
+/	                Division	        a / b	  3.333...
+//	                Floor division   	a // b    3
+%	                Modulus (remainder)	a % b	  1
+**	                Exponentiation   	a ** b	  1000
+
+Important differences:
+- / gives the division result, usually with decimals.
+- // gives the quotient rounded down.
+- % gives the remainder.
+- ** means power.
+
+2. Relational / Comparison operators
+a = 10
+b = 5
+
+Operator	Meaning	                Example 	Result
+==      	Equal to	            a == b	    False
+!=      	Not equal to	        a != b	    True
+>	        Greater than	        a > b	    True
+<       	Less than	            a < b	    False
+>=	        Greater than or equal	a >= b	    True
+<=	        Less than or equal  	a <= b	    False
+
+Remember:
+- = assigns a value.
+- == checks whether two values are equal.
+
+
+3. Assignment operators
+Used to assign or update variable values.
+x = 10
+Operator	Example	        Equivalent operation	New value
+=	        x = 10	        Assign 10	            10
++=	        x += 5	        x = x + 5	            15
+-=	        x -= 3	        x = x - 3	             7
+*=	        x *= 2      	x = x * 2	            20
+/=	        x /= 2	        x = x / 2	            5.0
+//=	        x //= 3     	x = x // 3	            3
+%=	        x %= 3	        x = x % 3	            1
+**=	        x **= 2	        x = x ** 2	            100
+
+Each example starts with x = 10 independently.
+
+balance = 1000
+balance += 500
+
+print(balance)
+Output: 1500
+
+4. Logical operators
+These are particularly important when writing conditions.
+
+Python has three logical operators:
+- and
+- or
+- not
+AND: Both conditions must be True.
+age = 20
+
+print(age >= 18 and age <= 60)
+Output: True
+Both conditions are true.
+
+OR: At least one condition must be True.
+day = "Saturday"
+
+print(day == "Saturday" or day == "Sunday")
+
+Output: True
+NOT: Reverses the Boolean result.
+is_raining = True
+
+print(not is_raining)
+Output: False
+
+Quick logical operator truth table
+A	    B	    A and B	    A or B
+True	True	True	    True
+True	False	False	    True
+False	True	False	    True
+False	False	False	    False
+
+not True = False
+
+not False = True
+5. Membership operators
+Used to check whether a value exists inside a sequence or collection, such as a string, list or tuple.
+
+Two operators:
+- in
+- not in
+Example:
+fruits = ["apple", "banana", "mango"]
+
+print("apple" in fruits)
+print("orange" not in fruits)
+True
+True
+
+Why?
+- Apple exists in the list.
+- Orange does not exist in the list.
+name = "Aziz"
+
+print("A" in name)
+Output: True
+6. Identity operators
+Python has two identity operators:
+- is
+- is not
+They check whether two references point to the same object in memory.
+
+Example:
+a = [1, 2, 3]
+b = a
+c = [1, 2, 3]
+
+print(a is b)
+print(a is c)
+Output:
+True
+False
+Why?
+- b = a makes both refer to the same list.
+- c creates a separate list, even though its contents are identical.
+Important difference:
+Operator	What it checks
+==	Whether values are equal
+is	Whether they are the same object
+7. Bitwise operators
+These operators work directly with the binary bits of integers (0s and 1s).
+
+For example:
+a = 5
+b = 3
+In binary:
+- 5 = 0101
+- 3 = 0011
+Operator	Meaning	Example	Result
+&	        Bitwise AND	5 & 3	1
+\|	        Bitwise OR	5 \| 3	7
+^	        Bitwise XOR	5 ^ 3	6
+~	        Bitwise NOT	~5	-6
+<<	        Left shift	5 << 1	10
+>>	        Right shift	5 >> 1	2
+
+For example, bitwise AND:
+  0101  (5)
+& 0011  (3)
+-------
+  0001  (1)
+
+  Only positions where both bits are 1 produce 1.

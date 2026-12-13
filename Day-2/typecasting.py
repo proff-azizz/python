@@ -1,4 +1,4 @@
-a,b=1,"2"
-c=int(b)
+a,b=1,"2" # HERE VALUE OF B=2 IS STRING 
+c=int(b) # HERE WE TYPECASTED(FORCED) THE VALUE OF B = 2 FROOM STRING TO INTEGER
 sum=a+c
 print(sum)

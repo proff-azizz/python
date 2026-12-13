@@ -1,0 +1,1 @@
+input=int(input("What number do you want to check"))

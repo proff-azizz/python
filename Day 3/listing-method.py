@@ -1,1 +1,16 @@
-list=[5]
+list=[5,3,4,6,2,1]
+list.append(9)
+print(list)
+list.sort()
+print(list)
+list.sort(reverse=True)
+print(list)
+list.reverse()
+print(list)
+list.insert(2,"Aziz")
+print(list)
+
+list.remove(2)
+print(list)
+list.pop(4)
+print(list)

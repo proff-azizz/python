@@ -10,5 +10,7 @@ student={
 }
 print(student["marks"]["Fundamentals of IT"])
 print(list(student["name"]))
+print(type(list(student["name"])))     ## To check the type if it is converted to list or not 
 print(tuple(student["marks"]))
-print()
+print(type(list(student["marks"])))   ## TO check the type of the dictionary i converted 
+print(student["marks"]["programming in C"])

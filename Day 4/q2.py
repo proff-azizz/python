@@ -1,1 +1,10 @@
-tup=
+ #Convert a tuple into a list, add a new element, and convert it back into a tuple.
+tup=(1,2,3,4,5)
+print(type(tup))
+list=list(tup)
+print(type(list))
+list.append(34)
+print(list)
+tup=tuple(list)
+print(type(tup))
+print(tup)

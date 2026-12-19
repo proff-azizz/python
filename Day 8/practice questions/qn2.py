@@ -6,9 +6,7 @@ i=0
 for look in tup:
    
     if(user == look):
-    
         print("Found at index",i)
-    
         break
     i+=1
 

@@ -11,8 +11,7 @@ print(tuple(disc.values()))
 print(disc.items())  #returns alll (Key,value) pairs as tuples 
 print(list(disc.items()))
 print(disc.get("name")) # returns the keys according to values (BEst practice) also you can't print multiple values using 1 get you have to do it like 
-#print(disc.get("name"), disc.get("Faculty"), disc.get("semester"))
-disc.update({"Age":19}) #inserts the specified items to value
-print(disc)
+ #print(disc.get("name"), disc.get("Faculty"), disc.get("semester"))
+disc.update({"Age":19}) #inserts the specified items to valueprint(disc)
 
 

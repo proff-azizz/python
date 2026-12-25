@@ -11,6 +11,3 @@ s2=student("sangam")
 print(s2.name)
 s3=student("Ushaa")
 print(s3.name)
-
-
-## Typ

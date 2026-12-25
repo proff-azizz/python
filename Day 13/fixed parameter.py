@@ -6,5 +6,7 @@ class student:
         self.name=name
         self.marks=marks
 s1=student("Aziz",78)
-print(s1.school_name,s1.name,s1.marks)       
+print(s1.school_name,s1.name,s1.marks) 
+s2=student("Ushaa",98)
+print(s2.school_name,s2.name,s2.marks)      
         

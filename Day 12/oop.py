@@ -13,5 +13,6 @@ class Bike:
     color="Orange"
     brand="KTM"
 Bike1=Bike() 
+
 print(Bike1.color)
-print(Bike1.brand)   
+print(Bike1.brand)  

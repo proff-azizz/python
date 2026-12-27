@@ -6,7 +6,7 @@ class Car:
     def model(self,model):
         self.model=model
 
-class maruti(Car):
+class maruti(Car):     
     def color(self,color):
         self.color=color
 
@@ -17,3 +17,4 @@ car1.color("black")
 print(car1.name)
 print(car1.model)
 print(car1.color)
+## this is an example of single inheritance

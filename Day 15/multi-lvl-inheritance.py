@@ -21,4 +21,4 @@ print(car1.name)
 print(car1.model)
 print(car1.color)
 print(car1.company)
-## this is an example of single inheritance
+## this is an example of multi level inheritance
